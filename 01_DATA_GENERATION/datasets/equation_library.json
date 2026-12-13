@@ -1,0 +1,962 @@
+[
+    {
+        "id": "eq_001",
+        "family": "polynomial",
+        "equation": "y = -1.08*x**4 + -1.35*x + -1.66",
+        "expression": "-1.08*x**4 + -1.35*x + -1.66",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_002",
+        "family": "polynomial",
+        "equation": "y = -3.03*x**3 + 2.35*x + -2.48",
+        "expression": "-3.03*x**3 + 2.35*x + -2.48",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_003",
+        "family": "polynomial",
+        "equation": "y = -1.09*x**2 + -1.69*x + 0.03",
+        "expression": "-1.09*x**2 + -1.69*x + 0.03",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_004",
+        "family": "polynomial",
+        "equation": "y = 2.39*x**2 + 0.9*x + 0.27",
+        "expression": "2.39*x**2 + 0.9*x + 0.27",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_005",
+        "family": "polynomial",
+        "equation": "y = 2.77*x**2 + 1.86*x + -2.96",
+        "expression": "2.77*x**2 + 1.86*x + -2.96",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_006",
+        "family": "polynomial",
+        "equation": "y = 2.02*x**3 + -2.07*x + 2.74",
+        "expression": "2.02*x**3 + -2.07*x + 2.74",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_007",
+        "family": "polynomial",
+        "equation": "y = -1.28*x**4 + -2.42*x + 2.08",
+        "expression": "-1.28*x**4 + -2.42*x + 2.08",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_008",
+        "family": "polynomial",
+        "equation": "y = 1.71*x**3 + 1.38*x + 0.22",
+        "expression": "1.71*x**3 + 1.38*x + 0.22",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_009",
+        "family": "polynomial",
+        "equation": "y = -2.66*x**3 + 1.98*x + 0.71",
+        "expression": "-2.66*x**3 + 1.98*x + 0.71",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_010",
+        "family": "polynomial",
+        "equation": "y = 2.37*x**3 + -2.58*x + 0.97",
+        "expression": "2.37*x**3 + -2.58*x + 0.97",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_011",
+        "family": "polynomial",
+        "equation": "y = -3.57*x**3 + 2.2*x + -0.72",
+        "expression": "-3.57*x**3 + 2.2*x + -0.72",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_012",
+        "family": "polynomial",
+        "equation": "y = 0.74*x**4 + -0.87*x + 1.02",
+        "expression": "0.74*x**4 + -0.87*x + 1.02",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_013",
+        "family": "polynomial",
+        "equation": "y = -2.83*x**2 + -1.97*x + 1.37",
+        "expression": "-2.83*x**2 + -1.97*x + 1.37",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_014",
+        "family": "polynomial",
+        "equation": "y = 2.14*x**4 + 2.94*x + 0.84",
+        "expression": "2.14*x**4 + 2.94*x + 0.84",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_015",
+        "family": "polynomial",
+        "equation": "y = -1.53*x**2 + 2.06*x + 1.66",
+        "expression": "-1.53*x**2 + 2.06*x + 1.66",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_016",
+        "family": "polynomial",
+        "equation": "y = -3.42*x**4 + -0.59*x + -2.6",
+        "expression": "-3.42*x**4 + -0.59*x + -2.6",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_017",
+        "family": "polynomial",
+        "equation": "y = 0.82*x**4 + 0.1*x + 2.31",
+        "expression": "0.82*x**4 + 0.1*x + 2.31",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_018",
+        "family": "polynomial",
+        "equation": "y = 1.43*x**4 + -2.16*x + 1.47",
+        "expression": "1.43*x**4 + -2.16*x + 1.47",
+        "complexity": 7,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_019",
+        "family": "polynomial",
+        "equation": "y = 1.62*x**3 + -0.43*x + 0.5",
+        "expression": "1.62*x**3 + -0.43*x + 0.5",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_020",
+        "family": "polynomial",
+        "equation": "y = -2.0*x**2 + -2.17*x + -0.04",
+        "expression": "-2.0*x**2 + -2.17*x + -0.04",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_021",
+        "family": "trigonometric",
+        "equation": "y = 2.65*sin(1.0*x) + 0.51",
+        "expression": "2.65*sin(1.0*x) + 0.51",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_022",
+        "family": "trigonometric",
+        "equation": "y = 2.48*sin(2.0*x) + 0.39",
+        "expression": "2.48*sin(2.0*x) + 0.39",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_023",
+        "family": "trigonometric",
+        "equation": "y = 1.46*sin(3.0*x) + 1.98",
+        "expression": "1.46*sin(3.0*x) + 1.98",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_024",
+        "family": "trigonometric",
+        "equation": "y = 1.82*sin(3.0*x) + 1.44",
+        "expression": "1.82*sin(3.0*x) + 1.44",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_025",
+        "family": "trigonometric",
+        "equation": "y = 0.53*sin(3.0*x) + -1.54",
+        "expression": "0.53*sin(3.0*x) + -1.54",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_026",
+        "family": "trigonometric",
+        "equation": "y = 2.71*sin(2.0*x) + 1.07",
+        "expression": "2.71*sin(2.0*x) + 1.07",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_027",
+        "family": "trigonometric",
+        "equation": "y = 1.35*sin(2.0*x) + -0.26",
+        "expression": "1.35*sin(2.0*x) + -0.26",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_028",
+        "family": "trigonometric",
+        "equation": "y = 1.63*sin(3.0*x) + 1.5",
+        "expression": "1.63*sin(3.0*x) + 1.5",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_029",
+        "family": "trigonometric",
+        "equation": "y = 1.16*sin(3.0*x) + 1.05",
+        "expression": "1.16*sin(3.0*x) + 1.05",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_030",
+        "family": "trigonometric",
+        "equation": "y = 1.77*sin(1.0*x) + 1.48",
+        "expression": "1.77*sin(1.0*x) + 1.48",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_031",
+        "family": "trigonometric",
+        "equation": "y = 1.25*sin(3.0*x) + 0.03",
+        "expression": "1.25*sin(3.0*x) + 0.03",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_032",
+        "family": "trigonometric",
+        "equation": "y = 1.0*sin(2.0*x) + 1.05",
+        "expression": "1.0*sin(2.0*x) + 1.05",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_033",
+        "family": "trigonometric",
+        "equation": "y = 1.85*sin(3.0*x) + 1.67",
+        "expression": "1.85*sin(3.0*x) + 1.67",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_034",
+        "family": "trigonometric",
+        "equation": "y = 2.0*sin(2.0*x) + -1.92",
+        "expression": "2.0*sin(2.0*x) + -1.92",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_035",
+        "family": "trigonometric",
+        "equation": "y = 2.82*sin(2.0*x) + -1.04",
+        "expression": "2.82*sin(2.0*x) + -1.04",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_036",
+        "family": "trigonometric",
+        "equation": "y = 1.1*sin(3.0*x) + 1.79",
+        "expression": "1.1*sin(3.0*x) + 1.79",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_037",
+        "family": "trigonometric",
+        "equation": "y = 0.71*sin(2.0*x) + 1.26",
+        "expression": "0.71*sin(2.0*x) + 1.26",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_038",
+        "family": "trigonometric",
+        "equation": "y = 2.94*sin(3.0*x) + 1.06",
+        "expression": "2.94*sin(3.0*x) + 1.06",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_039",
+        "family": "trigonometric",
+        "equation": "y = 0.82*sin(2.0*x) + 1.79",
+        "expression": "0.82*sin(2.0*x) + 1.79",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_040",
+        "family": "trigonometric",
+        "equation": "y = 0.91*sin(3.0*x) + 1.49",
+        "expression": "0.91*sin(3.0*x) + 1.49",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_041",
+        "family": "exponential",
+        "equation": "y = 1.56*exp(-0.5*x) + 1.72",
+        "expression": "1.56*exp(-0.5*x) + 1.72",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_042",
+        "family": "exponential",
+        "equation": "y = 2.39*exp(-0.5*x) + 0.85",
+        "expression": "2.39*exp(-0.5*x) + 0.85",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_043",
+        "family": "exponential",
+        "equation": "y = 1.5*exp(0.5*x) + -0.25",
+        "expression": "1.5*exp(0.5*x) + -0.25",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_044",
+        "family": "exponential",
+        "equation": "y = 1.79*exp(-1.0*x) + -1.01",
+        "expression": "1.79*exp(-1.0*x) + -1.01",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_045",
+        "family": "exponential",
+        "equation": "y = 0.66*exp(-1.0*x) + 0.35",
+        "expression": "0.66*exp(-1.0*x) + 0.35",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_046",
+        "family": "exponential",
+        "equation": "y = 1.08*exp(-0.5*x) + -1.97",
+        "expression": "1.08*exp(-0.5*x) + -1.97",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_047",
+        "family": "exponential",
+        "equation": "y = 2.27*exp(-1.0*x) + -1.08",
+        "expression": "2.27*exp(-1.0*x) + -1.08",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_048",
+        "family": "exponential",
+        "equation": "y = 2.76*exp(0.5*x) + -1.72",
+        "expression": "2.76*exp(0.5*x) + -1.72",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_049",
+        "family": "exponential",
+        "equation": "y = 1.1*exp(1.0*x) + -1.14",
+        "expression": "1.1*exp(1.0*x) + -1.14",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_050",
+        "family": "exponential",
+        "equation": "y = 0.83*exp(1.0*x) + -1.03",
+        "expression": "0.83*exp(1.0*x) + -1.03",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_051",
+        "family": "exponential",
+        "equation": "y = 1.68*exp(1.0*x) + -1.24",
+        "expression": "1.68*exp(1.0*x) + -1.24",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_052",
+        "family": "exponential",
+        "equation": "y = 0.74*exp(1.0*x) + -0.58",
+        "expression": "0.74*exp(1.0*x) + -0.58",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_053",
+        "family": "exponential",
+        "equation": "y = 1.53*exp(-1.0*x) + 0.69",
+        "expression": "1.53*exp(-1.0*x) + 0.69",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_054",
+        "family": "exponential",
+        "equation": "y = 2.96*exp(-1.0*x) + -1.76",
+        "expression": "2.96*exp(-1.0*x) + -1.76",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_055",
+        "family": "exponential",
+        "equation": "y = 2.32*exp(-1.0*x) + -1.01",
+        "expression": "2.32*exp(-1.0*x) + -1.01",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_056",
+        "family": "exponential",
+        "equation": "y = 0.98*exp(1.0*x) + -1.44",
+        "expression": "0.98*exp(1.0*x) + -1.44",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_057",
+        "family": "exponential",
+        "equation": "y = 0.96*exp(1.0*x) + -1.0",
+        "expression": "0.96*exp(1.0*x) + -1.0",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_058",
+        "family": "exponential",
+        "equation": "y = 2.81*exp(1.0*x) + 1.23",
+        "expression": "2.81*exp(1.0*x) + 1.23",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_059",
+        "family": "exponential",
+        "equation": "y = 2.64*exp(-1.0*x) + -1.8",
+        "expression": "2.64*exp(-1.0*x) + -1.8",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_060",
+        "family": "exponential",
+        "equation": "y = 3.0*exp(-1.0*x) + 1.88",
+        "expression": "3.0*exp(-1.0*x) + 1.88",
+        "complexity": 4,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_061",
+        "family": "logarithmic",
+        "equation": "y = 2.82*log(x + 2.62) + -1.33",
+        "expression": "2.82*log(x + 2.62) + -1.33",
+        "complexity": 4,
+        "domain": "x > -2.62"
+    },
+    {
+        "id": "eq_062",
+        "family": "logarithmic",
+        "equation": "y = 1.71*log(x + 1.03) + -0.4",
+        "expression": "1.71*log(x + 1.03) + -0.4",
+        "complexity": 4,
+        "domain": "x > -1.03"
+    },
+    {
+        "id": "eq_063",
+        "family": "logarithmic",
+        "equation": "y = 0.65*log(x + 1.45) + 1.94",
+        "expression": "0.65*log(x + 1.45) + 1.94",
+        "complexity": 4,
+        "domain": "x > -1.45"
+    },
+    {
+        "id": "eq_064",
+        "family": "logarithmic",
+        "equation": "y = 1.16*log(x + 2.46) + -0.18",
+        "expression": "1.16*log(x + 2.46) + -0.18",
+        "complexity": 4,
+        "domain": "x > -2.46"
+    },
+    {
+        "id": "eq_065",
+        "family": "logarithmic",
+        "equation": "y = 1.56*log(x + 2.89) + 1.98",
+        "expression": "1.56*log(x + 2.89) + 1.98",
+        "complexity": 4,
+        "domain": "x > -2.89"
+    },
+    {
+        "id": "eq_066",
+        "family": "logarithmic",
+        "equation": "y = 1.89*log(x + 2.3) + -1.38",
+        "expression": "1.89*log(x + 2.3) + -1.38",
+        "complexity": 4,
+        "domain": "x > -2.3"
+    },
+    {
+        "id": "eq_067",
+        "family": "logarithmic",
+        "equation": "y = 1.24*log(x + 2.92) + 0.32",
+        "expression": "1.24*log(x + 2.92) + 0.32",
+        "complexity": 4,
+        "domain": "x > -2.92"
+    },
+    {
+        "id": "eq_068",
+        "family": "logarithmic",
+        "equation": "y = 1.86*log(x + 2.37) + -1.77",
+        "expression": "1.86*log(x + 2.37) + -1.77",
+        "complexity": 4,
+        "domain": "x > -2.37"
+    },
+    {
+        "id": "eq_069",
+        "family": "logarithmic",
+        "equation": "y = 1.96*log(x + 1.76) + 1.41",
+        "expression": "1.96*log(x + 1.76) + 1.41",
+        "complexity": 4,
+        "domain": "x > -1.76"
+    },
+    {
+        "id": "eq_070",
+        "family": "logarithmic",
+        "equation": "y = 0.89*log(x + 2.9) + -1.68",
+        "expression": "0.89*log(x + 2.9) + -1.68",
+        "complexity": 4,
+        "domain": "x > -2.9"
+    },
+    {
+        "id": "eq_071",
+        "family": "logarithmic",
+        "equation": "y = 0.96*log(x + 1.99) + 0.7",
+        "expression": "0.96*log(x + 1.99) + 0.7",
+        "complexity": 4,
+        "domain": "x > -1.99"
+    },
+    {
+        "id": "eq_072",
+        "family": "logarithmic",
+        "equation": "y = 1.09*log(x + 0.8) + 1.56",
+        "expression": "1.09*log(x + 0.8) + 1.56",
+        "complexity": 4,
+        "domain": "x > -0.8"
+    },
+    {
+        "id": "eq_073",
+        "family": "logarithmic",
+        "equation": "y = 1.12*log(x + 1.99) + 0.48",
+        "expression": "1.12*log(x + 1.99) + 0.48",
+        "complexity": 4,
+        "domain": "x > -1.99"
+    },
+    {
+        "id": "eq_074",
+        "family": "logarithmic",
+        "equation": "y = 1.55*log(x + 1.96) + 0.09",
+        "expression": "1.55*log(x + 1.96) + 0.09",
+        "complexity": 4,
+        "domain": "x > -1.96"
+    },
+    {
+        "id": "eq_075",
+        "family": "logarithmic",
+        "equation": "y = 2.84*log(x + 1.01) + 0.86",
+        "expression": "2.84*log(x + 1.01) + 0.86",
+        "complexity": 4,
+        "domain": "x > -1.01"
+    },
+    {
+        "id": "eq_076",
+        "family": "logarithmic",
+        "equation": "y = 1.1*log(x + 1.49) + 0.69",
+        "expression": "1.1*log(x + 1.49) + 0.69",
+        "complexity": 4,
+        "domain": "x > -1.49"
+    },
+    {
+        "id": "eq_077",
+        "family": "logarithmic",
+        "equation": "y = 1.25*log(x + 1.29) + 1.01",
+        "expression": "1.25*log(x + 1.29) + 1.01",
+        "complexity": 4,
+        "domain": "x > -1.29"
+    },
+    {
+        "id": "eq_078",
+        "family": "logarithmic",
+        "equation": "y = 0.68*log(x + 1.65) + 1.99",
+        "expression": "0.68*log(x + 1.65) + 1.99",
+        "complexity": 4,
+        "domain": "x > -1.65"
+    },
+    {
+        "id": "eq_079",
+        "family": "logarithmic",
+        "equation": "y = 2.99*log(x + 0.68) + -1.15",
+        "expression": "2.99*log(x + 0.68) + -1.15",
+        "complexity": 4,
+        "domain": "x > -0.68"
+    },
+    {
+        "id": "eq_080",
+        "family": "logarithmic",
+        "equation": "y = 1.16*log(x + 2.83) + 1.52",
+        "expression": "1.16*log(x + 2.83) + 1.52",
+        "complexity": 4,
+        "domain": "x > -2.83"
+    },
+    {
+        "id": "eq_081",
+        "family": "mixed",
+        "equation": "y = 1.82*x**2 + 1.05*sin(x) + -1.37",
+        "expression": "1.82*x**2 + 1.05*sin(x) + -1.37",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_082",
+        "family": "mixed",
+        "equation": "y = 1.75*x**2 + 1.56*sin(x) + 0.45",
+        "expression": "1.75*x**2 + 1.56*sin(x) + 0.45",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_083",
+        "family": "mixed",
+        "equation": "y = 1.98*x**2 + 1.48*sin(x) + -1.97",
+        "expression": "1.98*x**2 + 1.48*sin(x) + -1.97",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_084",
+        "family": "mixed",
+        "equation": "y = 1.73*x**2 + 0.95*sin(x) + 0.65",
+        "expression": "1.73*x**2 + 0.95*sin(x) + 0.65",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_085",
+        "family": "mixed",
+        "equation": "y = 1.91*x**2 + 0.7*sin(x) + -1.54",
+        "expression": "1.91*x**2 + 0.7*sin(x) + -1.54",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_086",
+        "family": "mixed",
+        "equation": "y = 0.66*x**2 + 1.33*sin(x) + -0.91",
+        "expression": "0.66*x**2 + 1.33*sin(x) + -0.91",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_087",
+        "family": "mixed",
+        "equation": "y = 1.41*x**2 + 1.58*sin(x) + -1.19",
+        "expression": "1.41*x**2 + 1.58*sin(x) + -1.19",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_088",
+        "family": "mixed",
+        "equation": "y = 1.45*x**2 + 0.9*sin(x) + -0.05",
+        "expression": "1.45*x**2 + 0.9*sin(x) + -0.05",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_089",
+        "family": "mixed",
+        "equation": "y = 1.86*x**2 + 1.77*sin(x) + -1.63",
+        "expression": "1.86*x**2 + 1.77*sin(x) + -1.63",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_090",
+        "family": "mixed",
+        "equation": "y = 1.14*x**2 + 0.92*sin(x) + -1.99",
+        "expression": "1.14*x**2 + 0.92*sin(x) + -1.99",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_091",
+        "family": "mixed",
+        "equation": "y = 1.66*x**2 + 1.46*sin(x) + -0.95",
+        "expression": "1.66*x**2 + 1.46*sin(x) + -0.95",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_092",
+        "family": "mixed",
+        "equation": "y = 1.61*x**2 + 1.33*sin(x) + -0.29",
+        "expression": "1.61*x**2 + 1.33*sin(x) + -0.29",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_093",
+        "family": "mixed",
+        "equation": "y = 0.51*x**2 + 0.61*sin(x) + 1.53",
+        "expression": "0.51*x**2 + 0.61*sin(x) + 1.53",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_094",
+        "family": "mixed",
+        "equation": "y = 1.86*x**2 + 1.32*sin(x) + 1.34",
+        "expression": "1.86*x**2 + 1.32*sin(x) + 1.34",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_095",
+        "family": "mixed",
+        "equation": "y = 1.37*x**2 + 0.72*sin(x) + -1.49",
+        "expression": "1.37*x**2 + 0.72*sin(x) + -1.49",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_096",
+        "family": "mixed",
+        "equation": "y = 0.96*x**2 + 1.85*sin(x) + 1.18",
+        "expression": "0.96*x**2 + 1.85*sin(x) + 1.18",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_097",
+        "family": "mixed",
+        "equation": "y = 1.79*x**2 + 1.85*sin(x) + -1.16",
+        "expression": "1.79*x**2 + 1.85*sin(x) + -1.16",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_098",
+        "family": "mixed",
+        "equation": "y = 0.87*x**2 + 0.65*sin(x) + 1.12",
+        "expression": "0.87*x**2 + 0.65*sin(x) + 1.12",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_099",
+        "family": "mixed",
+        "equation": "y = 1.83*x**2 + 1.11*sin(x) + 0.48",
+        "expression": "1.83*x**2 + 1.11*sin(x) + 0.48",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_100",
+        "family": "mixed",
+        "equation": "y = 0.73*x**2 + 1.89*sin(x) + 1.46",
+        "expression": "0.73*x**2 + 1.89*sin(x) + 1.46",
+        "complexity": 6,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_101",
+        "family": "rational",
+        "equation": "y = 2.94/(x**2 + 2.53) + 1.53",
+        "expression": "2.94/(x**2 + 2.53) + 1.53",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_102",
+        "family": "rational",
+        "equation": "y = 0.56/(x**2 + 2.34) + -0.67",
+        "expression": "0.56/(x**2 + 2.34) + -0.67",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_103",
+        "family": "rational",
+        "equation": "y = 2.83/(x**2 + 2.51) + 1.46",
+        "expression": "2.83/(x**2 + 2.51) + 1.46",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_104",
+        "family": "rational",
+        "equation": "y = 2.53/(x**2 + 1.17) + 1.15",
+        "expression": "2.53/(x**2 + 1.17) + 1.15",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_105",
+        "family": "rational",
+        "equation": "y = 0.77/(x**2 + 2.68) + 1.43",
+        "expression": "0.77/(x**2 + 2.68) + 1.43",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_106",
+        "family": "rational",
+        "equation": "y = 1.06/(x**2 + 2.54) + -0.16",
+        "expression": "1.06/(x**2 + 2.54) + -0.16",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_107",
+        "family": "rational",
+        "equation": "y = 1.26/(x**2 + 2.49) + -1.09",
+        "expression": "1.26/(x**2 + 2.49) + -1.09",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_108",
+        "family": "rational",
+        "equation": "y = 0.56/(x**2 + 0.98) + -0.69",
+        "expression": "0.56/(x**2 + 0.98) + -0.69",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_109",
+        "family": "rational",
+        "equation": "y = 2.66/(x**2 + 2.92) + -0.88",
+        "expression": "2.66/(x**2 + 2.92) + -0.88",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_110",
+        "family": "rational",
+        "equation": "y = 2.1/(x**2 + 1.5) + 1.92",
+        "expression": "2.1/(x**2 + 1.5) + 1.92",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_111",
+        "family": "rational",
+        "equation": "y = 1.84/(x**2 + 2.85) + -1.54",
+        "expression": "1.84/(x**2 + 2.85) + -1.54",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_112",
+        "family": "rational",
+        "equation": "y = 2.93/(x**2 + 0.95) + 1.85",
+        "expression": "2.93/(x**2 + 0.95) + 1.85",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_113",
+        "family": "rational",
+        "equation": "y = 1.16/(x**2 + 0.77) + -0.26",
+        "expression": "1.16/(x**2 + 0.77) + -0.26",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_114",
+        "family": "rational",
+        "equation": "y = 2.32/(x**2 + 1.28) + 0.42",
+        "expression": "2.32/(x**2 + 1.28) + 0.42",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_115",
+        "family": "rational",
+        "equation": "y = 1.78/(x**2 + 1.46) + 0.31",
+        "expression": "1.78/(x**2 + 1.46) + 0.31",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_116",
+        "family": "rational",
+        "equation": "y = 1.14/(x**2 + 2.27) + -1.99",
+        "expression": "1.14/(x**2 + 2.27) + -1.99",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_117",
+        "family": "rational",
+        "equation": "y = 2.81/(x**2 + 1.85) + 0.88",
+        "expression": "2.81/(x**2 + 1.85) + 0.88",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_118",
+        "family": "rational",
+        "equation": "y = 2.35/(x**2 + 2.18) + -0.54",
+        "expression": "2.35/(x**2 + 2.18) + -0.54",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_119",
+        "family": "rational",
+        "equation": "y = 0.67/(x**2 + 2.16) + -0.68",
+        "expression": "0.67/(x**2 + 2.16) + -0.68",
+        "complexity": 5,
+        "domain": "all real x"
+    },
+    {
+        "id": "eq_120",
+        "family": "rational",
+        "equation": "y = 1.28/(x**2 + 2.62) + 0.88",
+        "expression": "1.28/(x**2 + 2.62) + 0.88",
+        "complexity": 5,
+        "domain": "all real x"
+    }
+]
